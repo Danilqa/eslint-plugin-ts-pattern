@@ -3,6 +3,14 @@
   "version": "0.0.4",
   "description": "ESLint plugin: warn when `if` is used on string-literal union types instead of ts-pattern's exhaustive `match`",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Danilqa/eslint-plugin-ts-pattern.git"
+  },
+  "homepage": "https://github.com/Danilqa/eslint-plugin-ts-pattern#readme",
+  "bugs": {
+    "url": "https://github.com/Danilqa/eslint-plugin-ts-pattern/issues"
+  },
   "keywords": [
     "eslint",
     "eslint-plugin",
